@@ -1,18 +1,23 @@
 #include <bits/stdc++.h>
 using namespace std;
 
+
+int n, m;
+
 vector<int> adj[1000000];
 vector<int> level(1000010, -1);
 vector<int> par(1000010, -1);
+vector<int> vis(n + 10, 0);
 
-int n, m;
+
+
 
 void bfs(int s)
 {
     queue<int> q;
     q.push(s);
 
-    vector<int> vis(n + 10, 0);
+    // vector<int> vis(n + 10, 0);
 
     vis[s] = 1;
     level[s] = 0;
@@ -28,6 +33,7 @@ void bfs(int s)
             if (!vis[v])
             {
                 q.push(v);
+                
                 vis[v] = 1;
 
                 level[v] = level[u] + 1;

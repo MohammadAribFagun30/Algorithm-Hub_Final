@@ -24,6 +24,9 @@ int main()
     queue<int> q;
 
     int start;
+
+    cout<<"Start : ";
+    
     cin >> start;
 
     q.push(start);
@@ -50,3 +53,12 @@ int main()
 
     return 0;
 }
+
+// 7 6
+// 1 2
+// 1 3
+// 2 4
+// 2 5
+// 3 6
+// 3 7
+// start : 1
